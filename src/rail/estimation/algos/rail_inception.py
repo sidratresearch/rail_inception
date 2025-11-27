@@ -115,6 +115,7 @@ class Inform_Inception(CatInformer):
     """
 
     name = "Inform_Inception"
+    entrypoint_function = "inform"  # the user-facing science function for this class
     config_options = CatInformer.config_options.copy()
     config_options.update(
         trainfrac=Param(float, 0.75, msg="fraction of training and validation data"),
@@ -157,6 +158,7 @@ class Inception(CatEstimator):
     """Inception estimator"""
 
     name = "Inception_Estimator"
+    entrypoint_function = "estimate"  # the user-facing science function for this class
     config_options = CatEstimator.config_options.copy()
     config_options.update()
 
